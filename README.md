@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1200&color=76DBD5&center=true&vCenter=true&width=520&lines=Polynya_Official" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1200&color=76DBD5&center=true&vCenter=true&width=520&lines=Polynnnnnnnya!" alt="Typing SVG" />
 
 <br />
 
@@ -26,6 +26,7 @@
 
 [![BiliBili](https://img.shields.io/badge/BiliBili-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546661334813065)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1nkoraMeow)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/1nkMeow4371)
 
 ---
 
